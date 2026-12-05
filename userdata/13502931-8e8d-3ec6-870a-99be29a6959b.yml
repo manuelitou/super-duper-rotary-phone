@@ -1,0 +1,41 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 84.232.60.4
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1796498654423
+  login: 1796498447181
+  kits:
+    color: 0
+money: '0'
+last-account-name: huroncititos
+lastlocation:
+  world: 1f048b20-2a51-4492-9d72-cce07e354d37
+  world-name: world
+  x: -810.2375000119209
+  y: 69.0
+  z: 99.31439042176855
+  yaw: -62.559326171875
+  pitch: 19.97762107849121
+logoutlocation:
+  world: 1f048b20-2a51-4492-9d72-cce07e354d37
+  world-name: world
+  x: -809.8979837222762
+  y: 69.875
+  z: 98.76633884966357
+  yaw: -2.911102294921875
+  pitch: 59.189659118652344
